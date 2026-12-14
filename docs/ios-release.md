@@ -1,5 +1,9 @@
 # Piston Forge — getting to the App Store
 
+> **Note (14/12/2026):** this page was written for the Capacitor build. The current app is the
+> native Swift app in `Native/`, built by `.github/workflows/native.yml`. The App Store steps and
+> the device-testing guidance below still apply to both builds.
+
 How the web game becomes an App Store app, what is done, and what only Zach can do.
 Research was done on 15/11/2026; anything marked UNVERIFIED was not confirmed from a primary
 source and must be checked on the live Apple page before it is relied on.

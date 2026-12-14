@@ -1,5 +1,10 @@
 # Piston Forge: what is built, and how complete each part is
 
+> **Snapshot, 18/11/2026.** These per-part percentages have not been reconciled since. They are
+> not the source of the project-completion figure: that comes only from `docs/roadmap.md`
+> (8/46 = 17.39% in the 28/11/2026 changelog). Read a part percentage as a dated estimate;
+> `CHANGELOG.md` is the record of what has changed since.
+
 Written 18/11/2026 evening for the "push as much as you can" build. **Percent = how much of the
 finished feature this part is**, judged against the v2 design
 (`docs/superpowers/specs/2026-11-18-piston-forge-v2-design.md`) and the three reference games, not

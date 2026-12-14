@@ -1,4 +1,26 @@
 # Changelog
+## 14/12/2026 @ 07:44:30 IST - "SubQ Savant 1.4 Free"
+
+**Project completion: 17.39%**
+Basis: 8 of 46 items ticked in `docs/roadmap.md`, unchanged by this commit (the count was re-checked, not re-ticked). Open: the remaining 38 items across the game, iPhone, pipeline, store and business sections, plus the stage 1 screen previews (item 46).
+
+**Goal:** orient the repository with a root README and one docs standard, without touching source, configs or history.
+
+**Added**
+- Root `README.md`: title and one-liner, status and date, what it is and who it is for, a mermaid overview, where the app lives (`Native/` current, `PistonForge/` original web build with its own README linked, not rewritten), quick start, repo map, architecture diagram, testing/verification table, deploy path, docs index and license line.
+- `docs/README.md`: reading order for the root docs with a mermaid map, plus cross-links to `PistonForge/docs/`.
+- `AGENTS.md`: test commands and docs rules for agents.
+- `LICENSE`: proprietary all-rights-reserved notice for ZB Automations, with third-party MIT/CC0 credits kept separate. No open-source grant was invented.
+
+**Changed**
+- `docs/roadmap.md`: added a re-verification note dated 14/12/2026. 8 of 46 ticked agrees with the 17.39% in the 28/11/2026 changelog; items 3, 11 and 22 have repo evidence but stay unticked because only Zach ticks items.
+- `docs/implementation-status.md`: marked the per-part percentages as an 18/11/2026 snapshot, not the source of the completion figure.
+- `docs/record.md` and `docs/ios-release.md`: flagged the Capacitor-era descriptions as superseded by the 16/11/2026 native Swift decision.
+
+**Verification:** docs-only. Roadmap tick count checked with a script (8 `- [x]` matches 8/46 = 17.39%). No build or test run: nothing executable changed and the machine is low-spec. Mermaid rendering was not previewed.
+
+**Files Touched:** `README.md`, `AGENTS.md`, `LICENSE`, `docs/README.md`, `docs/roadmap.md`, `docs/implementation-status.md`, `docs/record.md`, `docs/ios-release.md`, `CHANGELOG.md`.
+
 ## 28/11/2026 @ 06:27:24 IST - "claude-sonnet-5-5"
 
 **Project completion: 17.39%**

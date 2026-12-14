@@ -1,5 +1,11 @@
 # Piston Forge — launch checklist
 
+> **Re-verified 14/12/2026** against `CHANGELOG.md` (latest entry 28/11/2026): 8 of 46 items are
+> ticked, which is the 17.39% quoted there. The count agrees, but the ticks themselves were not
+> re-audited. Items 3, 11 and 22 now have evidence in the repo (`Native/UITests/`,
+> `Native/project.yml`, `.github/workflows/native.yml`) and are still unticked, so the real
+> figure may be higher. Only Zach ticks items; this note does not change the count.
+
 The countable list behind the "Project completion" figure in `CHANGELOG.md`. An item is ticked
 only when there is evidence for it (a passing command, a file in the repo, or Zach's word for
 business items). 46 items (41-46 added 15/11/2026 when the project went back to Phase E).
