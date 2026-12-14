@@ -1,0 +1,19 @@
+# License
+
+Copyright (c) 2026 ZB Automations. All rights reserved.
+
+Piston Forge is an internal ZB Automations product. No permission is granted to copy, modify,
+merge, publish, distribute, sublicense or sell this repository or its first-party code, assets
+or documentation without prior written permission from ZB Automations.
+
+This repository contains no open-source grant for the project itself. Third-party components
+and assets remain under their own licenses:
+
+- three.js - MIT (https://github.com/mrdoob/three.js)
+- Capacitor - MIT (https://github.com/ionic-team/capacitor)
+- engine-sim by AngeTheGreat - MIT (https://github.com/ange-yaghi/engine-sim)
+- ManusCC0 font - CC0 1.0; see `PistonForge/public/fonts/ManusCC0-LICENSE.txt`
+
+All car bodies, engines, scenes and sounds are generated in code by the project. Reference
+games noted in `PistonForge/docs/reference-notes.md` are named for research only: no code,
+assets, copy, vehicle designs, branding or trade dress is copied from them.

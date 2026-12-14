@@ -1,5 +1,9 @@
 # Piston Forge — getting to the App Store
 
+> **Note (14/12/2026):** this page was written for the Capacitor build. The current app is the
+> native Swift app in `Native/`, built by `.github/workflows/native.yml`. The App Store steps and
+> the device-testing guidance below still apply to both builds.
+
 How the web game becomes an App Store app, what is done, and what only Zach can do.
 Research was done on 15/11/2026; anything marked UNVERIFIED was not confirmed from a primary
 source and must be checked on the live Apple page before it is relied on.
@@ -79,7 +83,10 @@ PC is on and the phone is reachable by USB or Wi-Fi. AltStore is the alternative
 companion app on the phone and a server on the PC, so it is more moving parts for one app.
 
 Proven so far: `** BUILD SUCCEEDED **` for `iphoneos` and the .ipa contents were unpacked and
-checked. NOT yet done: an actual install on a phone.
+checked. An actual install on the phone is now also done, and the PC can drive the device:
+on 22/11/2026 Piston Forge 0.2.0 was confirmed installed on Zach's iPhone 13 (iOS 27.2) and
+launched, screenshotted and log-sampled from Windows over USB. See `docs/ios-device-testing.md`.
+The manual Sideloadly signing step above still applies to every new build and every 7 days.
 
 ## Must be checked on a real iPhone (cannot be proven from Windows)
 

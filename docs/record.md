@@ -20,6 +20,11 @@ are generated in code.
 
 ## How it is built
 
+> **Note (14/12/2026):** the Capacitor approach below is the original build. On 16/11/2026 Zach
+> chose a native Swift app, iOS only (`docs/roadmap.md`, `docs/plan/phase-e-plan.md`). The native
+> app now lives in `Native/` and is tracked by `docs/roadmap.md`; the web game and its
+> Capacitor shell remain in `PistonForge/` until the native build replaces them.
+
 - Web game: three.js, TypeScript, Vite. First MVP built by Manus.
 - iOS shell: Capacitor 8 (WKWebView), game bundled fully offline.
 - No Mac on site: iOS builds run on GitHub Actions macOS runners.

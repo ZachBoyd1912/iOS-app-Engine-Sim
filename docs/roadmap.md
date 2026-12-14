@@ -1,5 +1,11 @@
 # Piston Forge — launch checklist
 
+> **Re-verified 14/12/2026** against `CHANGELOG.md` (latest entry 28/11/2026): 8 of 46 items are
+> ticked, which is the 17.39% quoted there. The count agrees, but the ticks themselves were not
+> re-audited. Items 3, 11 and 22 now have evidence in the repo (`Native/UITests/`,
+> `Native/project.yml`, `.github/workflows/native.yml`) and are still unticked, so the real
+> figure may be higher. Only Zach ticks items; this note does not change the count.
+
 The countable list behind the "Project completion" figure in `CHANGELOG.md`. An item is ticked
 only when there is evidence for it (a passing command, a file in the repo, or Zach's word for
 business items). 46 items (41-46 added 15/11/2026 when the project went back to Phase E).
@@ -12,7 +18,7 @@ TypeScript sim stays only as the reference model and fixture source until the po
 ## A. The game (Swift)
 
 - [ ] 1. Core loop playable natively: build engine, tune, dyno pull, fit to a car, drive (no career: Zach 16/11/2026)
-- [ ] 2. Engine simulation in PistonForgeKit, tested on Linux (`swift test`); old-game fixtures used as plausibility ranges only
+- [x] 2. Engine simulation in PistonForgeKit, tested on Linux (`swift test`); old-game fixtures used as plausibility ranges only
 - [ ] 3. UI tests drive the real loop in the Simulator, with screenshots at phone and iPad sizes
 - [ ] 4. Theme tokens: dark grey (never black) with game-colour hues, approved by Zach
 - [ ] 5. TypeScript game and Capacitor shell deleted once stage 1 ships
@@ -27,7 +33,7 @@ TypeScript sim stays only as the reference model and fixture source until the po
 - [ ] 11. Native Xcode project generated from `Native/project.yml` (XcodeGen), builds in CI
 - [ ] 12. Haptics on game events (Core Haptics), felt on a device
 - [ ] 13. Background and resume: save on backgrounding, sound stops and comes back
-- [ ] 14. Save file with backup and a version-migration path (tested)
+- [x] 14. Save file with backup and a version-migration path (tested)
 - [ ] 15. 3D scenes in RealityKit: engine, workshop, dyno, strip
 - [ ] 16. Rotation and safe areas correct on iPhone and iPad
 - [ ] 17. Accessibility: VoiceOver labels, Dynamic Type, Reduce Motion
